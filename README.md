@@ -1,4 +1,4 @@
-# @fastify/static — Multiple Zero-Day Vulnerabilities
+# @fastify/static — Multiple Previously Unreported Finding Vulnerabilities
 
 **Package:** [`@fastify/static`](https://www.npmjs.com/package/@fastify/static)  
 **Affected versions:** 8.0.0 — 9.1.0  
@@ -243,7 +243,7 @@ node poc.js
 ### Expected Output
 
 ```
-@fastify/static Zero-Day PoC Results
+@fastify/static Previously Unreported Finding PoC Results
 
 [200] Vuln #3: Dir listing leaks dotfiles
   Response: <html>...<a href=".git/">.git/</a>...
